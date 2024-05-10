@@ -18,4 +18,4 @@
 
 ## Commands to Create
 ## Fun
-* Trivia [Winnings to Bal - $50 per correct question with max of 5 per 24 hour period?]
+* Trivia [Winnings to Bal - $50 per correct question with max of one every 4 hours?]
