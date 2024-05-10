@@ -16,8 +16,3 @@
 * Ban - ``ban``
 * Warn - ``warn``
 
-## Bot Development Commands
-* Shutdown - ``dstop``
-* Reload Slash Commands - ``dreload``
-* Reload Development Commands - ``dreloaddev``
-
