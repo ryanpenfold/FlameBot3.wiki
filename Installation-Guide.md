@@ -7,7 +7,7 @@ Installation of Flame is roughly the same as the other two versions, however the
 You will need to begin setting up:
 * [The Latest LTS Version of Node.js](https://nodejs.org)
 * [Git](https://git-scm.com/)
-* 
+* Discord.js
 
 ## Installation
 Install Git and Node.js using the links above.
